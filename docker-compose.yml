@@ -1,0 +1,7 @@
+# One Kafka broker (KRaft mode, no ZooKeeper). Start with: docker compose up -d
+services:
+  kafka:
+    image: apache/kafka:latest
+    container_name: kafka
+    ports:
+      - "9092:9092"
